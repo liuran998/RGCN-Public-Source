@@ -1,0 +1,1 @@
+acquired_abnormality	location_of	experimental_model_of_disease

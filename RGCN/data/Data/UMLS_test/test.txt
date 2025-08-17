@@ -1,0 +1,2 @@
+steroid	interacts_with	eicosanoid
+clinical_attribute	isa	conceptual_entity

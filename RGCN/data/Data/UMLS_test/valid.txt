@@ -1,0 +1,1 @@
+nucleic_acid_nucleoside_or_nucleotide	affects	mental_or_behavioral_dysfunction
